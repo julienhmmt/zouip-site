@@ -25,7 +25,7 @@ export const shelves: Shelf[] = [
     height: 198,
     pieces: [
       { file: 'pair-sailor', name: { fr: 'Vieux loups de glace', en: 'Old Sea Dogs' }, item: { fr: 'Paire marin', en: 'Sailor pair' }, way: 'earn', goal: { fr: 'Atteindre 1 000 m', en: 'Reach 1,000 m' } },
-      { file: 'pair-mountain', name: { fr: 'Sommet du froid', en: 'Peak Chill' }, item: { fr: 'Paire montagne', en: 'Mountain pair' }, way: 'earn', goal: { fr: 'Éviter 5 trous', en: 'Dodge 5 holes' } },
+      { file: 'pair-mountain', name: { fr: 'Sommet du froid', en: 'Peak Chill' }, item: { fr: 'Paire montagne', en: 'Mountain pair' }, way: 'earn', goal: { fr: 'Éviter 5 trous en un lancer', en: 'Dodge 5 holes in one throw' } },
       { file: 'pair-aviator', name: { fr: 'Pas fait pour voler', en: 'Flightless Aces' }, item: { fr: 'Paire aviateur', en: 'Aviator pair' }, way: 'ice' },
       { file: 'pair-fisher', name: { fr: 'Bredouilles', en: 'Nothing Biting' }, item: { fr: 'Paire pêcheur', en: 'Fishing pair' }, way: 'ice' },
       { file: 'pair-party', name: { fr: 'Fêtards givrés', en: 'Party Animals' }, item: { fr: 'Paire fête', en: 'Party pair' }, way: 'ice' },

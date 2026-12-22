@@ -73,7 +73,7 @@ export const privacy: Record<Lang, Document> = {
         title: 'L’application',
         paragraphs: [
           'Zouip ne collecte aucune donnée personnelle. L’application n’a pas de compte, pas de publicité, pas d’outil de mesure ni de suivi, et n’envoie rien d’elle-même sur Internet. Elle ne demande aucune autorisation et n’envoie aucune notification.',
-          'Le record, les hauts faits, le réglage du son et le fait d’avoir vu l’aide sont enregistrés sur votre iPhone uniquement. Ils peuvent faire partie de la sauvegarde de l’iPhone (iCloud ou ordinateur), gérée par Apple selon vos réglages. L’éditeur n’y a pas accès.',
+          'Le record, les hauts faits, les glaçons, le vestiaire, le réglage du son et le fait d’avoir vu l’aide sont enregistrés sur votre iPhone uniquement. Ils peuvent faire partie de la sauvegarde de l’iPhone (iCloud ou ordinateur), gérée par Apple selon vos réglages. L’éditeur n’y a pas accès.',
           'Le bouton « Partager » crée sur votre iPhone une image du lancer et un court texte, sans aucune donnée personnelle. Ils ne partent que si vous choisissez un destinataire ou une application, qui les traite alors selon ses propres règles.',
           'L’éditeur ne reçoit rien et ne transmet aucune donnée à des tiers.',
         ],
@@ -105,7 +105,7 @@ export const privacy: Record<Lang, Document> = {
         title: 'The app',
         paragraphs: [
           'Zouip does not collect any personal data. The app has no account, no advertising, no analytics or tracking tool, and sends nothing over the Internet by itself. It asks for no permission and sends no notification.',
-          "Your record, your achievements, the sound setting and the fact that you have seen the help are stored on your iPhone only. They may be part of your iPhone's backup (iCloud or computer), handled by Apple according to your settings. The publisher has no access to it.",
+          "Your record, your achievements, your ice cubes, your wardrobe, the sound setting and the fact that you have seen the help are stored on your iPhone only. They may be part of your iPhone's backup (iCloud or computer), handled by Apple according to your settings. The publisher has no access to it.",
           'The “Share” button creates a picture of your throw and a short text on your iPhone, with no personal data. They are only sent if you choose a recipient or an app, which then handles them under its own rules.',
           'The publisher receives nothing and passes no data to third parties.',
         ],
