@@ -3,8 +3,8 @@ import type { Lang } from './i18n';
 export interface Section {
   title: string;
   paragraphs: string[];
-  /** affiche l'adresse de contact sous la section */
-  withEmail?: boolean;
+  /** sous la section : l'adresse de contact (page d'aide), ou un lien vers cette page */
+  contact?: 'email' | 'link';
 }
 
 export interface Document {
@@ -18,7 +18,7 @@ export const help: Record<Lang, Document> = {
     title: 'Aide et contact',
     intro: [],
     sections: [
-      { title: 'Nous écrire', paragraphs: [], withEmail: true },
+      { title: 'Nous écrire', paragraphs: [], contact: 'email' },
       {
         title: 'Comment jouer',
         paragraphs: [
@@ -35,7 +35,7 @@ export const help: Record<Lang, Document> = {
     title: 'Help and contact',
     intro: [],
     sections: [
-      { title: 'Write to us', paragraphs: [], withEmail: true },
+      { title: 'Write to us', paragraphs: [], contact: 'email' },
       {
         title: 'How to play',
         paragraphs: [
@@ -75,7 +75,7 @@ export const privacy: Record<Lang, Document> = {
         paragraphs: [
           "Votre adresse et votre message servent uniquement à vous répondre. Ils sont supprimés au plus tard un an après le dernier échange. Vous pouvez demander à les consulter, les corriger ou les supprimer à l'adresse de contact. Vous pouvez aussi saisir la CNIL (cnil.fr).",
         ],
-        withEmail: true,
+        contact: 'link',
       },
       { title: 'Enfants', paragraphs: ["L'application est tout public et ne collecte aucune donnée, quel que soit l'âge."] },
       { title: 'Ces pages web', paragraphs: ["Elles sont hébergées par GitHub (GitHub Pages), qui peut enregistrer des données techniques de connexion (dont l'adresse IP)."] },
@@ -106,7 +106,7 @@ export const privacy: Record<Lang, Document> = {
         paragraphs: [
           'Your address and your message are only used to reply to you. They are deleted no later than one year after the last exchange. You can ask to see, correct or delete them at the contact address. You can also refer the matter to the CNIL (cnil.fr), the French data protection authority.',
         ],
-        withEmail: true,
+        contact: 'link',
       },
       { title: 'Children', paragraphs: ['The app is suitable for all ages and collects no data, whatever your age.'] },
       { title: 'These web pages', paragraphs: ['They are hosted by GitHub (GitHub Pages), which may record technical connection data (including the IP address).'] },
@@ -135,7 +135,7 @@ export const preview: Record<Lang, Preview> = {
     ],
   },
   en: {
-    title: 'A look at the first mini-game',
+    title: 'A look at Slip & Floe',
     intro: 'The first Zouip mini-game: the bear blows, the penguin slides as far as it can. These are work-in-progress pictures with French screens; the app may still change.',
     shots: [
       { file: 'home', caption: 'Ready to play' },

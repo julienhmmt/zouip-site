@@ -1,6 +1,6 @@
 ---
 import type { Document } from '../content';
-import { email, type Lang, type Page } from '../i18n';
+import { email, href, ui, type Lang, type Page } from '../i18n';
 import Layout from '../layouts/Layout.astro';
 
 interface Props {
@@ -20,7 +20,8 @@ const { lang, page, doc } = Astro.props;
       <section>
         <h2>{section.title}</h2>
         {section.paragraphs.map((text) => <p>{text}</p>)}
-        {section.withEmail && <p><a href={`mailto:${email}`}>{email}</a></p>}
+        {section.contact === 'email' && <p><a href={`mailto:${email}`}>{email}</a></p>}
+        {section.contact === 'link' && <p><a href={href(lang, 'help')}>{ui[lang].nav.help}</a></p>}
       </section>
     ))}
   </article>

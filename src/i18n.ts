@@ -18,7 +18,6 @@ export const ui = {
   fr: {
     nav: { home: 'Accueil', preview: 'Aperçu', help: 'Aide et contact', privacy: 'Confidentialité' },
     other: 'English',
-    contact: 'Contact',
     skip: 'Aller au contenu',
     heroAlt: 'Un ours blanc souffle vers un pingouin sur la banquise.',
     tagline: 'Petits jeux pour iPhone, jouables hors ligne.',
@@ -27,7 +26,6 @@ export const ui = {
   en: {
     nav: { home: 'Home', preview: 'Preview', help: 'Help and contact', privacy: 'Privacy' },
     other: 'Français',
-    contact: 'Contact',
     skip: 'Skip to content',
     heroAlt: 'A polar bear blows towards a penguin on the ice floe.',
     tagline: 'Small iPhone games that work offline.',
