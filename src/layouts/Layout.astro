@@ -61,7 +61,7 @@ const url = (path: string) => new URL(path, Astro.site).href;
         Zouip
       </a>
       <nav aria-label={t.menu}>
-        {(['preview', 'help'] as const).map((p) => (
+        {(['preview', 'wardrobe', 'help'] as const).map((p) => (
           <a href={href(lang, p)} aria-current={p === page ? 'page' : undefined}>{t.nav[p]}</a>
         ))}
         <a class="lang" href={href(other, here)} hreflang={other} lang={other} aria-label={`${other.toUpperCase()}, ${t.other}`}>

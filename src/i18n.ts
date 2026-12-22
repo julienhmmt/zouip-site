@@ -1,5 +1,5 @@
 export type Lang = 'fr' | 'en';
-export type Page = 'home' | 'preview' | 'help' | 'privacy';
+export type Page = 'home' | 'preview' | 'wardrobe' | 'help' | 'privacy';
 
 export const email = 'julien@hommet.net';
 
@@ -8,8 +8,8 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 export const asset = (path: string): string => base + path;
 
 const paths: Record<Lang, Record<Page, string>> = {
-  fr: { home: '', preview: 'apercu', help: 'aide', privacy: 'confidentialite' },
-  en: { home: 'en/', preview: 'en/preview', help: 'en/help', privacy: 'en/privacy' },
+  fr: { home: '', preview: 'apercu', wardrobe: 'vestiaire', help: 'aide', privacy: 'confidentialite' },
+  en: { home: 'en/', preview: 'en/preview', wardrobe: 'en/wardrobe', help: 'en/help', privacy: 'en/privacy' },
 };
 
 export const href = (lang: Lang, page: Page): string => base + paths[lang][page];
@@ -36,19 +36,21 @@ interface Copy {
 export const ui: Record<Lang, Copy> = {
   fr: {
     locale: 'fr_FR',
-    nav: { home: 'Accueil', preview: 'Aperçu', help: 'Aide', privacy: 'Confidentialité' },
+    nav: { home: 'Accueil', preview: 'Aperçu', wardrobe: 'Vestiaire', help: 'Aide', privacy: 'Confidentialité' },
     other: 'English',
     skip: 'Aller au contenu',
     menu: 'Menu principal',
     titles: {
       home: 'Zouip, petits jeux pour iPhone',
       preview: 'Aperçu du jeu · Zouip',
+      wardrobe: 'Le vestiaire · Zouip',
       help: 'Aide et contact · Zouip',
       privacy: 'Confidentialité · Zouip',
     },
     descriptions: {
       home: 'Soufflez le pingouin le plus loin possible sur la banquise. Un jeu pour iPhone, hors ligne, sans publicité et sans compte.',
       preview: 'Quelques images de Souffle Banquise, le premier mini-jeu de Zouip.',
+      wardrobe: 'Les tenues de l’ours et du pingouin, en préparation : leurs noms et la façon de les obtenir dans le jeu.',
       help: 'Comment jouer à Zouip, les questions fréquentes et comment nous écrire.',
       privacy: 'Zouip ne collecte aucune donnée personnelle : la politique de confidentialité complète.',
     },
@@ -67,19 +69,21 @@ export const ui: Record<Lang, Copy> = {
   },
   en: {
     locale: 'en_GB',
-    nav: { home: 'Home', preview: 'Preview', help: 'Help', privacy: 'Privacy' },
+    nav: { home: 'Home', preview: 'Preview', wardrobe: 'Wardrobe', help: 'Help', privacy: 'Privacy' },
     other: 'Français',
     skip: 'Skip to content',
     menu: 'Main menu',
     titles: {
       home: 'Zouip, small games for iPhone',
       preview: 'Game preview · Zouip',
+      wardrobe: 'The wardrobe · Zouip',
       help: 'Help and contact · Zouip',
       privacy: 'Privacy · Zouip',
     },
     descriptions: {
       home: 'Blow the penguin as far as you can across the ice. An iPhone game that works offline, with no ads and no account.',
       preview: 'A few pictures of Slip & Floe, the first Zouip mini-game.',
+      wardrobe: 'Outfits for the bear and the penguin, still in the works: their names and how to get them in the game.',
       help: 'How to play Zouip, frequently asked questions and how to write to us.',
       privacy: 'Zouip collects no personal data: read the full privacy policy.',
     },
