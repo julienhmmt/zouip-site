@@ -1,0 +1,13 @@
+---
+import { asset, href, notFound } from '../i18n';
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout lang="fr">
+  <div class="card center">
+    <img src={asset('img/icon.png')} alt="" width="96" height="96" />
+    <h1>{notFound.fr}</h1>
+    <p><a class="button" href={href('fr', 'home')}>Retour à l’accueil</a></p>
+    <p lang="en">{notFound.en} <a href={href('en', 'home')}>Back to home</a></p>
+  </div>
+</Layout>

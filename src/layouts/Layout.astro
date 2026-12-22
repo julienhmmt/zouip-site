@@ -1,17 +1,19 @@
 ---
-import { asset, href, ui, type Lang, type Page } from '../i18n';
+import { asset, href, notFound, ui, type Lang, type Page } from '../i18n';
 import '../styles.css';
 
 interface Props {
   lang: Lang;
-  page: Page;
+  /** absent sur la page 404 */
+  page?: Page;
 }
 
 const { lang, page } = Astro.props;
 const t = ui[lang];
 const other: Lang = lang === 'fr' ? 'en' : 'fr';
-const pages: Page[] = ['home', 'preview', 'help', 'privacy'];
-const title = page === 'home' ? 'Zouip' : `${t.nav[page]} · Zouip`;
+const here = page ?? 'home';
+const title = page ? t.titles[page] : notFound.title;
+const description = page ? t.descriptions[page] : `${notFound.fr} ${notFound.en}`;
 const url = (path: string) => new URL(path, Astro.site).href;
 ---
 
@@ -21,27 +23,57 @@ const url = (path: string) => new URL(path, Astro.site).href;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
-    <meta name="description" content={t.tagline} />
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f6c9a8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#131c38" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href={asset('img/icon.png')} />
+    <link rel="apple-touch-icon" href={asset('img/icon.png')} />
     <link rel="preload" href={asset('fonts/fredoka.woff2')} as="font" type="font/woff2" crossorigin />
-    <link rel="alternate" hreflang={lang} href={url(href(lang, page))} />
-    <link rel="alternate" hreflang={other} href={url(href(other, page))} />
+    {page ? (
+      <Fragment>
+        <link rel="canonical" href={url(href(lang, page))} />
+        <link rel="alternate" hreflang={lang} href={url(href(lang, page))} />
+        <link rel="alternate" hreflang={other} href={url(href(other, page))} />
+        <link rel="alternate" hreflang="x-default" href={url(href('fr', page))} />
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Zouip" />
+        <meta property="og:locale" content={t.locale} />
+        <meta property="og:title" content={title} />
+        <meta property="og:description" content={description} />
+        <meta property="og:url" content={url(href(lang, page))} />
+        <meta property="og:image" content={url(asset('img/share.jpg'))} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content={t.home.heroAlt} />
+        <meta name="twitter:card" content="summary_large_image" />
+      </Fragment>
+    ) : (
+      <meta name="robots" content="noindex" />
+    )}
   </head>
   <body>
     <a class="skip" href="#content">{t.skip}</a>
     <header>
-      <a class="brand" href={href(lang, 'home')}>
-        <img src={asset('img/icon.png')} alt="" width="44" height="44" />
+      <a class="brand" href={href(lang, 'home')} aria-current={page === 'home' ? 'page' : undefined}>
+        <img src={asset('img/icon.png')} alt="" width="40" height="40" />
         Zouip
       </a>
-      <nav>
-        {pages.map((p) => (
+      <nav aria-label={t.menu}>
+        {(['preview', 'help'] as const).map((p) => (
           <a href={href(lang, p)} aria-current={p === page ? 'page' : undefined}>{t.nav[p]}</a>
         ))}
-        <a href={href(other, page)} hreflang={other} lang={other}>{t.other}</a>
+        <a class="lang" href={href(other, here)} hreflang={other} lang={other} aria-label={`${other.toUpperCase()}, ${t.other}`}>
+          {other.toUpperCase()}
+        </a>
       </nav>
     </header>
-    <main id="content"><slot /></main>
-    <footer>© 2026 Julien HOMMET · <a href={asset('fonts/OFL.txt')}>Fredoka (OFL)</a></footer>
+    <main id="content" tabindex="-1"><slot /></main>
+    <footer>
+      <a href={href(lang, 'privacy')} aria-current={page === 'privacy' ? 'page' : undefined}>{t.nav.privacy}</a>
+      <a href={href(lang, 'help')}>{t.nav.help}</a>
+      <a href={asset('fonts/OFL.txt')}>Fredoka (OFL)</a>
+      <span>© 2026 Julien HOMMET</span>
+    </footer>
   </body>
 </html>

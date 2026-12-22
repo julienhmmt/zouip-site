@@ -22,13 +22,17 @@ export const help: Record<Lang, Document> = {
       {
         title: 'Comment jouer',
         paragraphs: [
-          "Maintenez pour charger, relâchez, puis touchez quand le pingouin est dans le cercle : l'ours souffle. En vol, gardez le doigt posé pour planer. Pendant la glisse, touchez pour un petit saut qui évite les trous d'eau. Poisson rond corail : rebond. Poisson fin bleu : vitesse.",
+          'Maintenez pour charger, puis relâchez.',
+          'Touchez quand le pingouin est dans le cercle : l’ours souffle.',
+          'En vol, gardez le doigt posé pour planer.',
+          'Pendant la glisse, touchez pour un petit saut qui évite les trous d’eau.',
+          'Poisson rond corail : rebond. Poisson fin bleu : vitesse.',
         ],
       },
-      { title: 'Faut-il Internet ?', paragraphs: ['Non.'] },
-      { title: 'Pas de son ?', paragraphs: ["Vérifiez le bouton son du jeu, le mode silencieux et le volume de l'iPhone."] },
-      { title: 'Mon record a disparu', paragraphs: ["Il est enregistré sur l'iPhone. Supprimer l'application l'efface, sauf restauration d'une sauvegarde."] },
-      { title: 'Un bug ?', paragraphs: ["Écrivez-nous avec le modèle d'iPhone, la version d'iOS et la version de Zouip (écran « À propos »)."] },
+      { title: 'Faut-il Internet ?', paragraphs: ['Non.'] },
+      { title: 'Pas de son ?', paragraphs: ['Vérifiez le bouton son du jeu, le mode silencieux et le volume de l’iPhone.'] },
+      { title: 'Mon record a disparu', paragraphs: ['Il est enregistré sur l’iPhone. Supprimer l’application l’efface, sauf restauration d’une sauvegarde.'] },
+      { title: 'Un bug ?', paragraphs: ['Écrivez-nous avec le modèle d’iPhone, la version d’iOS et la version de Zouip (écran « À propos »).'] },
     ],
   },
   en: {
@@ -39,7 +43,11 @@ export const help: Record<Lang, Document> = {
       {
         title: 'How to play',
         paragraphs: [
-          'Hold to charge, release, then tap when the penguin is inside the circle: the bear blows. In the air, keep your finger down to glide. While sliding, tap for a small hop over water holes. Round coral fish: bounce. Slim blue fish: speed.',
+          'Hold to charge, then release.',
+          'Tap when the penguin is inside the circle: the bear blows.',
+          'In the air, keep your finger down to glide.',
+          'While sliding, tap for a small hop over water holes.',
+          'Round coral fish: bounce. Slim blue fish: speed.',
         ],
       },
       { title: 'Do I need the Internet?', paragraphs: ['No.'] },
@@ -53,33 +61,33 @@ export const help: Record<Lang, Document> = {
 export const privacy: Record<Lang, Document> = {
   fr: {
     title: 'Politique de confidentialité de Zouip',
-    intro: ['Dernière mise à jour : 22 décembre 2026', 'Éditeur : Julien HOMMET.'],
+    intro: ['Dernière mise à jour : 22 décembre 2026', 'Éditeur : Julien HOMMET.'],
     sections: [
       {
-        title: "L'application",
+        title: 'L’application',
         paragraphs: [
-          "Zouip ne collecte aucune donnée personnelle. L'application n'a pas de compte, pas de publicité, pas d'outil de mesure ni de suivi, et n'envoie rien sur Internet. Elle ne demande aucune autorisation et n'envoie aucune notification.",
-          "Le record, les hauts faits, le réglage du son et le fait d'avoir vu l'aide sont enregistrés sur votre iPhone uniquement. Ils peuvent faire partie de la sauvegarde de l'iPhone (iCloud ou ordinateur), gérée par Apple selon vos réglages. L'éditeur n'y a pas accès.",
-          "Aucune donnée n'est partagée avec des tiers.",
+          'Zouip ne collecte aucune donnée personnelle. L’application n’a pas de compte, pas de publicité, pas d’outil de mesure ni de suivi, et n’envoie rien sur Internet. Elle ne demande aucune autorisation et n’envoie aucune notification.',
+          'Le record, les hauts faits, le réglage du son et le fait d’avoir vu l’aide sont enregistrés sur votre iPhone uniquement. Ils peuvent faire partie de la sauvegarde de l’iPhone (iCloud ou ordinateur), gérée par Apple selon vos réglages. L’éditeur n’y a pas accès.',
+          'Aucune donnée n’est partagée avec des tiers.',
         ],
       },
       {
         title: 'Conservation et suppression',
         paragraphs: [
-          "Ces informations restent tant que l'application est installée. La supprimer les efface de l'iPhone.",
-          "Si vous avez accepté le partage des données d'analyse avec les développeurs dans les réglages d'iOS, Apple peut transmettre à l'éditeur des rapports de plantage et des statistiques anonymes. Ce réglage se désactive dans Réglages, Confidentialité et sécurité, Analyse et améliorations.",
+          'Ces informations restent tant que l’application est installée. La supprimer les efface de l’iPhone.',
+          'Si vous avez accepté le partage des données d’analyse avec les développeurs dans les réglages d’iOS, Apple peut transmettre à l’éditeur des rapports de plantage et des statistiques anonymes. Ce réglage se désactive dans Réglages, Confidentialité et sécurité, Analyse et améliorations.',
         ],
       },
       {
         title: 'Si vous nous écrivez',
         paragraphs: [
-          "Votre adresse et votre message servent uniquement à vous répondre. Ils sont supprimés au plus tard un an après le dernier échange. Vous pouvez demander à les consulter, les corriger ou les supprimer à l'adresse de contact. Vous pouvez aussi saisir la CNIL (cnil.fr).",
+          'Votre adresse et votre message servent uniquement à vous répondre. Ils sont supprimés au plus tard un an après le dernier échange. Vous pouvez demander à les consulter, les corriger ou les supprimer à l’adresse de contact. Vous pouvez aussi saisir la CNIL (cnil.fr).',
         ],
         contact: 'link',
       },
-      { title: 'Enfants', paragraphs: ["L'application est tout public et ne collecte aucune donnée, quel que soit l'âge."] },
-      { title: 'Ces pages web', paragraphs: ["Elles sont hébergées par GitHub (GitHub Pages), qui peut enregistrer des données techniques de connexion (dont l'adresse IP)."] },
-      { title: 'Changements', paragraphs: ["Si l'application se met à traiter des données (compte, Game Center, achats), cette page sera mise à jour avant la diffusion de la version concernée."] },
+      { title: 'Enfants', paragraphs: ['L’application est tout public et ne collecte aucune donnée, quel que soit l’âge.'] },
+      { title: 'Ces pages web', paragraphs: ['Elles sont hébergées par GitHub (GitHub Pages), qui peut enregistrer des données techniques de connexion (dont l’adresse IP).'] },
+      { title: 'Changements', paragraphs: ['Si l’application se met à traiter des données (compte, Game Center, achats), cette page sera mise à jour avant la diffusion de la version concernée.'] },
     ],
   },
   en: {
@@ -118,32 +126,32 @@ export const privacy: Record<Lang, Document> = {
 export interface Preview {
   title: string;
   intro: string;
-  shots: { file: string; caption: string }[];
+  shots: { file: string; caption: string; alt: string }[];
 }
 
 export const preview: Record<Lang, Preview> = {
   fr: {
-    title: 'Aperçu de Souffle Banquise',
-    intro: "Le premier mini-jeu de Zouip : l'ours souffle, le pingouin glisse le plus loin possible. Images de travail, l'application peut encore changer.",
+    title: 'Souffle Banquise en images',
+    intro: 'L’ours souffle, le pingouin glisse le plus loin possible. Ce sont des images de travail\u00a0: l’application peut encore changer.',
     shots: [
-      { file: 'home', caption: 'Prêt à jouer' },
-      { file: 'blow', caption: 'Soufflez au bon moment' },
-      { file: 'fish', caption: 'Poissons et bonus en vol' },
-      { file: 'slide', caption: 'Glissez, sautez les trous' },
-      { file: 'night', caption: 'Nouveaux paysages' },
-      { file: 'record', caption: 'Battez votre record' },
+      { file: 'takeoff', caption: 'C’est parti\u202f!', alt: 'Le pingouin s’envole, poussé par le souffle de l’ours.' },
+      { file: 'fish', caption: 'Poissons et bonus', alt: 'Le pingouin en vol près de poissons, d’une fusée et d’un ballon.' },
+      { file: 'slide', caption: 'Sautez les trous', alt: 'Le pingouin glisse sur le ventre vers un trou d’eau.' },
+      { file: 'forest', caption: 'La forêt enneigée', alt: 'Glissade devant des sapins, à 1\u202f205 mètres.' },
+      { file: 'night', caption: 'Sous les aurores', alt: 'La banquise de nuit, avec la lune et une aurore boréale.' },
+      { file: 'village', caption: 'Le village d’igloos', alt: 'Glissade de nuit devant des igloos éclairés.' },
     ],
   },
   en: {
-    title: 'A look at Slip & Floe',
-    intro: 'The first Zouip mini-game: the bear blows, the penguin slides as far as it can. These are work-in-progress pictures with French screens; the app may still change.',
+    title: 'Slip & Floe in pictures',
+    intro: 'The bear blows, the penguin slides as far as it can. These are work-in-progress pictures: the app may still change.',
     shots: [
-      { file: 'home', caption: 'Ready to play' },
-      { file: 'blow', caption: 'Blow at the right time' },
-      { file: 'fish', caption: 'Fish and bonuses in the air' },
-      { file: 'slide', caption: 'Slide and hop over holes' },
-      { file: 'night', caption: 'New landscapes' },
-      { file: 'record', caption: 'Beat your record' },
+      { file: 'takeoff', caption: 'Off you go!', alt: 'The penguin takes off, pushed by the bear’s breath.' },
+      { file: 'fish', caption: 'Fish and bonuses', alt: 'The penguin flying near fish, a rocket and a balloon.' },
+      { file: 'slide', caption: 'Hop over holes', alt: 'The penguin belly-slides towards a water hole.' },
+      { file: 'forest', caption: 'The snowy forest', alt: 'Sliding past fir trees, at 1,205 metres.' },
+      { file: 'night', caption: 'Under the northern lights', alt: 'The ice floe at night, with the moon and an aurora.' },
+      { file: 'village', caption: 'The igloo village', alt: 'Sliding at night past lit igloos.' },
     ],
   },
 };

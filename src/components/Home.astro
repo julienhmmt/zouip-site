@@ -11,15 +11,21 @@ const t = ui[lang];
 ---
 
 <Layout lang={lang} page="home">
-  <img class="hero" src={asset('img/banquise.webp')} alt={t.heroAlt} width="1040" height="537" />
-  <div class="card center">
-    <h1>Zouip</h1>
-    <p>{t.tagline}</p>
-    <p class="soon">{t.soon}</p>
-    <p class="actions">
-      <a class="button" href={href(lang, 'preview')}>{t.nav.preview}</a>
-      <a href={href(lang, 'help')}>{t.nav.help}</a>
-      <a href={href(lang, 'privacy')}>{t.nav.privacy}</a>
-    </p>
+  <div class="intro">
+    <img class="hero" src={asset('img/banquise.webp')} alt={t.home.heroAlt} width="1040" height="537" fetchpriority="high" />
+    <div>
+      <h1>{t.home.headline}</h1>
+      <p class="lead">{t.home.lead}</p>
+      <p><a class="button" href={href(lang, 'preview')}>{t.home.cta}</a></p>
+      <p class="soon">{t.soon}</p>
+    </div>
   </div>
+  <ul class="points">
+    {t.home.points.map((point) => (
+      <li class="card">
+        <h2>{point.title}</h2>
+        <p>{point.text}</p>
+      </li>
+    ))}
+  </ul>
 </Layout>
