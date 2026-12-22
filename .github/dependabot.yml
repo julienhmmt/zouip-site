@@ -11,3 +11,7 @@ updates:
     groups:
       site:
         patterns: ['*']
+    # TypeScript 7 : attendre qu'Astro le prenne en charge
+    ignore:
+      - dependency-name: typescript
+        update-types: ['version-update:semver-major']
