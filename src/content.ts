@@ -142,24 +142,26 @@ export interface Preview {
 export const preview: Record<Lang, Preview> = {
   fr: {
     title: 'Souffle Banquise en images',
-    intro: 'L’ours souffle, le pingouin glisse le plus loin possible. Ce sont des maquettes\u00a0: l’application peut encore changer.',
+    intro: 'L’ours souffle, le pingouin glisse le plus loin possible. Captures de l’application en cours de développement\u00a0: elle peut encore changer.',
     shots: [
-      { file: 'fr/home', caption: 'Prêt à jouer', alt: 'Écran d’accueil : l’ours, le pingouin, le record et le bouton Jouer.' },
-      { file: 'fr/start', caption: 'Dosez l’élan', alt: 'L’ours attend, la jauge de puissance se remplit.' },
-      { file: 'fr/slide', caption: 'Glissez et ramassez', alt: 'Le pingouin glisse sur le ventre, près de poissons et d’un trou d’eau.' },
-      { file: 'fr/bonus', caption: 'Bonus et malus', alt: 'En vol, parmi les pastilles claires à attraper et les pastilles foncées à éviter.' },
-      { file: 'fr/end', caption: 'Battez votre record', alt: 'Fin de lancer à 214 mètres, nouveau record.' },
+      { file: 'fr/home', caption: 'Prêt à jouer', alt: 'Écran d’accueil : l’ours, le pingouin, le record, les glaçons et le bouton Jouer.' },
+      { file: 'fr/start', caption: 'Soufflez au bon moment', alt: 'L’ours souffle sur le pingouin, entouré d’un cercle ; la jauge de puissance est en bas.' },
+      { file: 'fr/glide', caption: 'Planez', alt: 'Le pingouin en vol au-dessus de la banquise, avec le vent affiché.' },
+      { file: 'fr/slide', caption: 'Glissez et sautez les trous', alt: 'Le pingouin glisse sur le ventre, près de ressorts et d’un trou d’eau.' },
+      { file: 'fr/end', caption: 'Gagnez des glaçons', alt: 'Fin de lancer à 796,9 mètres : nouveau record, glaçons gagnés et nouvel objet.' },
+      { file: 'fr/scenery', caption: 'Choisissez votre décor', alt: 'Le vestiaire, onglet Décors : banquise, couchant, grotte et village de glace.' },
     ],
   },
   en: {
     title: 'Slip & Floe in pictures',
-    intro: 'The bear blows, the penguin slides as far as it can. These are mock-ups: the app may still change.',
+    intro: 'The bear blows, the penguin slides as far as it can. Screenshots of the app in development: it may still change.',
     shots: [
-      { file: 'en/home', caption: 'Ready to play', alt: 'Home screen: the bear, the penguin, your best and the Play button.' },
-      { file: 'en/start', caption: 'Build up power', alt: 'The bear waits while the power gauge fills.' },
-      { file: 'en/slide', caption: 'Slide and grab', alt: 'The penguin belly-slides near fish and a water hole.' },
-      { file: 'en/bonus', caption: 'Bonuses and traps', alt: 'In the air, among light badges to catch and dark badges to avoid.' },
-      { file: 'en/end', caption: 'Beat your best', alt: 'End of a 214-metre throw, a new best.' },
+      { file: 'en/home', caption: 'Ready to play', alt: 'Home screen: the bear, the penguin, your best, ice cubes and the Play button.' },
+      { file: 'en/start', caption: 'Puff at the right time', alt: 'The bear blows on the penguin, which is inside a circle; the power gauge is below.' },
+      { file: 'en/glide', caption: 'Glide', alt: 'The penguin in the air above the ice floe, with the wind shown.' },
+      { file: 'en/slide', caption: 'Slide and hop the holes', alt: 'The penguin belly-slides near snow mounds and a water hole.' },
+      { file: 'en/end', caption: 'Earn ice cubes', alt: 'End of a 505.6-metre throw, with ice cubes earned and progress towards an item.' },
+      { file: 'en/scenery', caption: 'Pick your scenery', alt: 'The wardrobe, Scenery tab: ice floe, sunset, cave and ice village.' },
     ],
   },
 };
