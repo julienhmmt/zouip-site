@@ -1,0 +1,26 @@
+---
+import { asset, email, href, ui, type Lang } from '../i18n';
+import Layout from '../layouts/Layout.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = ui[lang];
+---
+
+<Layout lang={lang} page="home">
+  <img class="hero" src={asset('img/banquise.webp')} alt={t.heroAlt} width="1040" height="537" />
+  <div class="card center">
+    <h1>Zouip</h1>
+    <p>{t.tagline}</p>
+    <p class="soon">{t.soon}</p>
+    <p class="actions">
+      <a class="button" href={href(lang, 'preview')}>{t.nav.preview}</a>
+      <a href={href(lang, 'help')}>{t.nav.help}</a>
+      <a href={href(lang, 'privacy')}>{t.nav.privacy}</a>
+    </p>
+    <p>{t.contact}{lang === 'fr' ? ' : ' : ': '}<a href={`mailto:${email}`}>{email}</a></p>
+  </div>
+</Layout>

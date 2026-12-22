@@ -1,0 +1,149 @@
+import type { Lang } from './i18n';
+
+export interface Section {
+  title: string;
+  paragraphs: string[];
+  /** affiche l'adresse de contact sous la section */
+  withEmail?: boolean;
+}
+
+export interface Document {
+  title: string;
+  intro: string[];
+  sections: Section[];
+}
+
+export const help: Record<Lang, Document> = {
+  fr: {
+    title: 'Aide et contact',
+    intro: [],
+    sections: [
+      { title: 'Nous écrire', paragraphs: [], withEmail: true },
+      {
+        title: 'Comment jouer',
+        paragraphs: [
+          "Maintenez pour charger, relâchez, puis touchez quand le pingouin est dans le cercle : l'ours souffle. En vol, gardez le doigt posé pour planer. Pendant la glisse, touchez pour un petit saut qui évite les trous d'eau. Poisson rond corail : rebond. Poisson fin bleu : vitesse.",
+        ],
+      },
+      { title: 'Faut-il Internet ?', paragraphs: ['Non.'] },
+      { title: 'Pas de son ?', paragraphs: ["Vérifiez le bouton son du jeu, le mode silencieux et le volume de l'iPhone."] },
+      { title: 'Mon record a disparu', paragraphs: ["Il est enregistré sur l'iPhone. Supprimer l'application l'efface, sauf restauration d'une sauvegarde."] },
+      { title: 'Un bug ?', paragraphs: ["Écrivez-nous avec le modèle d'iPhone, la version d'iOS et la version de Zouip (écran « À propos »)."] },
+    ],
+  },
+  en: {
+    title: 'Help and contact',
+    intro: [],
+    sections: [
+      { title: 'Write to us', paragraphs: [], withEmail: true },
+      {
+        title: 'How to play',
+        paragraphs: [
+          'Hold to charge, release, then tap when the penguin is inside the circle: the bear blows. In the air, keep your finger down to glide. While sliding, tap for a small hop over water holes. Round coral fish: bounce. Slim blue fish: speed.',
+        ],
+      },
+      { title: 'Do I need the Internet?', paragraphs: ['No.'] },
+      { title: 'No sound?', paragraphs: ["Check the in-game sound button, silent mode and your iPhone's volume."] },
+      { title: 'My record is gone', paragraphs: ['It is stored on the iPhone. Deleting the app erases it, unless you restore a backup.'] },
+      { title: 'Found a bug?', paragraphs: ['Write to us with your iPhone model, your iOS version and your Zouip version (the “About” screen).'] },
+    ],
+  },
+};
+
+export const privacy: Record<Lang, Document> = {
+  fr: {
+    title: 'Politique de confidentialité de Zouip',
+    intro: ['Dernière mise à jour : 22 décembre 2026', 'Éditeur : Julien HOMMET.'],
+    sections: [
+      {
+        title: "L'application",
+        paragraphs: [
+          "Zouip ne collecte aucune donnée personnelle. L'application n'a pas de compte, pas de publicité, pas d'outil de mesure ni de suivi, et n'envoie rien sur Internet. Elle ne demande aucune autorisation et n'envoie aucune notification.",
+          "Le record, les hauts faits, le réglage du son et le fait d'avoir vu l'aide sont enregistrés sur votre iPhone uniquement. Ils peuvent faire partie de la sauvegarde de l'iPhone (iCloud ou ordinateur), gérée par Apple selon vos réglages. L'éditeur n'y a pas accès.",
+          "Aucune donnée n'est partagée avec des tiers.",
+        ],
+      },
+      {
+        title: 'Conservation et suppression',
+        paragraphs: [
+          "Ces informations restent tant que l'application est installée. La supprimer les efface de l'iPhone.",
+          "Si vous avez accepté le partage des données d'analyse avec les développeurs dans les réglages d'iOS, Apple peut transmettre à l'éditeur des rapports de plantage et des statistiques anonymes. Ce réglage se désactive dans Réglages, Confidentialité et sécurité, Analyse et améliorations.",
+        ],
+      },
+      {
+        title: 'Si vous nous écrivez',
+        paragraphs: [
+          "Votre adresse et votre message servent uniquement à vous répondre. Ils sont supprimés au plus tard un an après le dernier échange. Vous pouvez demander à les consulter, les corriger ou les supprimer à l'adresse de contact. Vous pouvez aussi saisir la CNIL (cnil.fr).",
+        ],
+        withEmail: true,
+      },
+      { title: 'Enfants', paragraphs: ["L'application est tout public et ne collecte aucune donnée, quel que soit l'âge."] },
+      { title: 'Ces pages web', paragraphs: ["Elles sont hébergées par GitHub (GitHub Pages), qui peut enregistrer des données techniques de connexion (dont l'adresse IP)."] },
+      { title: 'Changements', paragraphs: ["Si l'application se met à traiter des données (compte, Game Center, achats), cette page sera mise à jour avant la diffusion de la version concernée."] },
+    ],
+  },
+  en: {
+    title: 'Zouip privacy policy',
+    intro: ['Last updated: 22 December 2026', 'Publisher: Julien HOMMET.'],
+    sections: [
+      {
+        title: 'The app',
+        paragraphs: [
+          'Zouip does not collect any personal data. The app has no account, no advertising, no analytics or tracking tool, and sends nothing over the Internet. It asks for no permission and sends no notification.',
+          "Your record, your achievements, the sound setting and the fact that you have seen the help are stored on your iPhone only. They may be part of your iPhone's backup (iCloud or computer), handled by Apple according to your settings. The publisher has no access to it.",
+          'No data is shared with third parties.',
+        ],
+      },
+      {
+        title: 'Retention and deletion',
+        paragraphs: [
+          'This information is kept as long as the app is installed. Deleting the app erases it from the iPhone.',
+          'If you have agreed in iOS settings to share analytics with app developers, Apple may send the publisher crash reports and anonymous statistics. You can turn this off in Settings, Privacy & Security, Analytics & Improvements.',
+        ],
+      },
+      {
+        title: 'If you write to us',
+        paragraphs: [
+          'Your address and your message are only used to reply to you. They are deleted no later than one year after the last exchange. You can ask to see, correct or delete them at the contact address. You can also refer the matter to the CNIL (cnil.fr), the French data protection authority.',
+        ],
+        withEmail: true,
+      },
+      { title: 'Children', paragraphs: ['The app is suitable for all ages and collects no data, whatever your age.'] },
+      { title: 'These web pages', paragraphs: ['They are hosted by GitHub (GitHub Pages), which may record technical connection data (including the IP address).'] },
+      { title: 'Changes', paragraphs: ['If the app starts processing data (account, Game Center, purchases), this page will be updated before the version concerned is released.'] },
+    ],
+  },
+};
+
+export interface Preview {
+  title: string;
+  intro: string;
+  shots: { file: string; caption: string }[];
+}
+
+export const preview: Record<Lang, Preview> = {
+  fr: {
+    title: 'Aperçu de Souffle Banquise',
+    intro: "Le premier mini-jeu de Zouip : l'ours souffle, le pingouin glisse le plus loin possible. Images de travail, l'application peut encore changer.",
+    shots: [
+      { file: 'home', caption: 'Prêt à jouer' },
+      { file: 'blow', caption: 'Soufflez au bon moment' },
+      { file: 'fish', caption: 'Poissons et bonus en vol' },
+      { file: 'slide', caption: 'Glissez, sautez les trous' },
+      { file: 'night', caption: 'Nouveaux paysages' },
+      { file: 'record', caption: 'Battez votre record' },
+    ],
+  },
+  en: {
+    title: 'A look at the first mini-game',
+    intro: 'The first Zouip mini-game: the bear blows, the penguin slides as far as it can. These are work-in-progress pictures with French screens; the app may still change.',
+    shots: [
+      { file: 'home', caption: 'Ready to play' },
+      { file: 'blow', caption: 'Blow at the right time' },
+      { file: 'fish', caption: 'Fish and bonuses in the air' },
+      { file: 'slide', caption: 'Slide and hop over holes' },
+      { file: 'night', caption: 'New landscapes' },
+      { file: 'record', caption: 'Beat your record' },
+    ],
+  },
+};

@@ -1,0 +1,47 @@
+---
+import { asset, href, ui, type Lang, type Page } from '../i18n';
+import '../styles.css';
+
+interface Props {
+  lang: Lang;
+  page: Page;
+}
+
+const { lang, page } = Astro.props;
+const t = ui[lang];
+const other: Lang = lang === 'fr' ? 'en' : 'fr';
+const pages: Page[] = ['home', 'preview', 'help', 'privacy'];
+const title = page === 'home' ? 'Zouip' : `${t.nav[page]} · Zouip`;
+const url = (path: string) => new URL(path, Astro.site).href;
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={t.tagline} />
+    <link rel="icon" href={asset('img/icon.png')} />
+    <link rel="preload" href={asset('fonts/fredoka.woff2')} as="font" type="font/woff2" crossorigin />
+    <link rel="alternate" hreflang={lang} href={url(href(lang, page))} />
+    <link rel="alternate" hreflang={other} href={url(href(other, page))} />
+  </head>
+  <body>
+    <a class="skip" href="#content">{t.skip}</a>
+    <header>
+      <a class="brand" href={href(lang, 'home')}>
+        <img src={asset('img/icon.png')} alt="" width="44" height="44" />
+        Zouip
+      </a>
+      <nav>
+        {pages.map((p) => (
+          <a href={href(lang, p)} aria-current={p === page ? 'page' : undefined}>{t.nav[p]}</a>
+        ))}
+        <a href={href(other, page)} hreflang={other} lang={other}>{t.other}</a>
+      </nav>
+    </header>
+    <main id="content"><slot /></main>
+    <footer>© 2026 Julien HOMMET · <a href={asset('fonts/OFL.txt')}>Fredoka (OFL)</a></footer>
+  </body>
+</html>

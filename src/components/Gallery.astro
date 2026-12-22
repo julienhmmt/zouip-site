@@ -1,0 +1,30 @@
+---
+import { preview } from '../content';
+import { asset, ui, type Lang } from '../i18n';
+import Layout from '../layouts/Layout.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const doc = preview[lang];
+---
+
+<Layout lang={lang} page="preview">
+  <div class="card center">
+    <h1>{doc.title}</h1>
+    <p>{doc.intro}</p>
+    <p class="soon">{ui[lang].soon}</p>
+  </div>
+  <ul class="shots">
+    {doc.shots.map((shot, i) => (
+      <li>
+        <figure>
+          <img src={asset(`img/preview/${shot.file}.webp`)} alt="" width="390" height="844" loading={i < 2 ? 'eager' : 'lazy'} />
+          <figcaption>{shot.caption}</figcaption>
+        </figure>
+      </li>
+    ))}
+  </ul>
+</Layout>

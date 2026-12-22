@@ -1,0 +1,27 @@
+---
+import type { Document } from '../content';
+import { email, type Lang, type Page } from '../i18n';
+import Layout from '../layouts/Layout.astro';
+
+interface Props {
+  lang: Lang;
+  page: Page;
+  doc: Document;
+}
+
+const { lang, page, doc } = Astro.props;
+---
+
+<Layout lang={lang} page={page}>
+  <article class="card">
+    <h1>{doc.title}</h1>
+    {doc.intro.map((text) => <p>{text}</p>)}
+    {doc.sections.map((section) => (
+      <section>
+        <h2>{section.title}</h2>
+        {section.paragraphs.map((text) => <p>{text}</p>)}
+        {section.withEmail && <p><a href={`mailto:${email}`}>{email}</a></p>}
+      </section>
+    ))}
+  </article>
+</Layout>
