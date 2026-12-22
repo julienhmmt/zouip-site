@@ -12,6 +12,8 @@
   --sky: #f6c9a8;
   --ink: #26324c;
   --accent: #a33f27;
+  --earn: #2f6440;
+  --ice: #1f5f80;
   --button: #b4472b;
   --shadow: #5a3a2033;
 }
@@ -24,6 +26,8 @@
     --sky: #131c38;
     --ink: #f3ecdd;
     --accent: #ffab8f;
+    --earn: #9fe0b0;
+    --ice: #9bd8f5;
     --shadow: #00000055;
   }
 }
@@ -57,7 +61,7 @@ main:focus { outline: none; }
 header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 0.5rem; }
 .brand { display: flex; align-items: center; gap: 0.5rem; font-size: 1.45rem; text-decoration: none; }
 .brand img { border-radius: 10px; }
-nav { display: flex; gap: clamp(0.75rem, 4vw, 1.5rem); margin-left: auto; }
+nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 clamp(0.6rem, 2.5vw, 1.5rem); margin-left: auto; }
 nav a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
 nav a[aria-current] { text-decoration: underline 3px var(--accent); }
 .lang { justify-content: center; min-width: 44px; }
@@ -138,6 +142,27 @@ body::after {
   body::after { background-image: url('/zouip-site/img/decor-night.svg'); }
 }
 
+h3 { margin: 0.5rem 0 0; font: 600 1.05rem/1.25 Fredoka, system-ui, sans-serif; }
+section { scroll-margin-top: 1rem; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.5rem; margin: 1.25rem 0 0; padding: 0; list-style: none; font-size: 0.95rem; }
+.jump { justify-content: center; margin: 0.75rem 0 0; }
+.jump a { text-decoration: underline; }
+
+.pieces { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: 0.75rem; margin: 0.75rem 0 0; padding: 0; list-style: none; }
+.pieces li { background: var(--paper); border-radius: 18px 15px 19px 16px; box-shadow: 0 6px 16px var(--shadow); padding: 0 0 0.75rem; text-align: center; overflow: hidden; }
+.pieces img { display: block; width: 100%; height: auto; }
+.pieces h3, .pieces p { padding: 0 0.5rem; }
+.pieces p { margin: 0.2rem 0 0; font-size: 0.85rem; line-height: 1.35; }
+.pieces .tag { margin-top: 0.4rem; }
+
+.tag { display: inline-block; border: 2px solid; border-radius: 999px; font: 600 0.8rem/1.4 Fredoka, system-ui, sans-serif; }
+.pieces .tag, .legend .tag { padding: 0.05rem 0.6rem; }
+.earn { color: var(--earn); }
+.ice { color: var(--ice); }
+.shop { color: var(--accent); }
+
 @media (min-width: 40rem) {
   .card { padding: 2rem 2.25rem; }
   .points .card { padding: 1.5rem; }
@@ -151,3 +176,4 @@ body::after {
 @media print {
   nav, body::after, .skip { display: none; }
 }
+@media (max-width: 26rem) { nav { font-size: 0.95rem; gap: 0 0.6rem; } .jump { font-size: 1rem; } .brand { font-size: 1.3rem; } .brand img { width: 34px; height: 34px; } .lang { min-width: 32px; } }

@@ -1,0 +1,45 @@
+---
+import { asset, type Lang } from '../i18n';
+import Layout from '../layouts/Layout.astro';
+import { shelves, wardrobe, type Way } from '../wardrobe';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = wardrobe[lang];
+const ways: Way[] = ['earn', 'ice', 'shop'];
+const colon = lang === 'fr' ? '\u00a0:' : ':';
+---
+
+<Layout lang={lang} page="wardrobe">
+  <div class="head">
+    <h1>{t.title}</h1>
+    {t.intro.map((text) => <p>{text}</p>)}
+  </div>
+  <ul class="legend">
+    {ways.map((way) => (
+      <li><span class={`tag ${way}`}>{t.ways[way].tag}</span> {t.ways[way].text}</li>
+    ))}
+  </ul>
+  <nav class="jump" aria-label={t.jump}>
+    {shelves.map((shelf) => <a href={`#${shelf.id}`}>{shelf.title[lang]}</a>)}
+  </nav>
+  {shelves.map((shelf) => (
+    <section id={shelf.id}>
+      <h2>{shelf.title[lang]}</h2>
+      <ul class="pieces">
+        {shelf.pieces.map((piece) => (
+          <li>
+            <img src={asset(`img/wardrobe/${piece.file}.webp`)} alt="" width="297" height={shelf.height} loading="lazy" />
+            <h3>{piece.name[lang]}</h3>
+            <p>{piece.item[lang]}</p>
+            <p class={`tag ${piece.way}`}>{t.ways[piece.way].tag}</p>
+            {piece.goal && <p class="goal"><span class="sr">{t.ways.earn.tag}{colon} </span>{piece.goal[lang]}</p>}
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Layout>
