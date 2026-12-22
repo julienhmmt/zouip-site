@@ -138,8 +138,6 @@ export const preview: Record<Lang, Preview> = {
       { file: 'fr/start', caption: 'Dosez l’élan', alt: 'L’ours attend, la jauge de puissance se remplit.' },
       { file: 'fr/slide', caption: 'Glissez et ramassez', alt: 'Le pingouin glisse sur le ventre, près de poissons et d’un trou d’eau.' },
       { file: 'fr/end', caption: 'Battez votre record', alt: 'Fin de lancer à 214 mètres, nouveau record.' },
-      { file: 'night', caption: 'Sous les aurores', alt: 'La banquise de nuit, avec la lune et une aurore boréale.' },
-      { file: 'village', caption: 'Le village d’igloos', alt: 'Glissade de nuit devant des igloos éclairés.' },
     ],
   },
   en: {
@@ -150,8 +148,6 @@ export const preview: Record<Lang, Preview> = {
       { file: 'en/start', caption: 'Build up power', alt: 'The bear waits while the power gauge fills.' },
       { file: 'en/slide', caption: 'Slide and grab', alt: 'The penguin belly-slides near fish and a water hole.' },
       { file: 'en/end', caption: 'Beat your best', alt: 'End of a 214-metre throw, a new best.' },
-      { file: 'night', caption: 'Under the northern lights', alt: 'The ice floe at night, with the moon and an aurora.' },
-      { file: 'village', caption: 'The igloo village', alt: 'Sliding at night past lit igloos.' },
     ],
   },
 };
