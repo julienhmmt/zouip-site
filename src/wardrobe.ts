@@ -1,6 +1,6 @@
 import type { Lang } from './i18n';
 
-export type Way = 'earn' | 'ice' | 'shop';
+export type Way = 'free' | 'earn' | 'ice' | 'shop';
 
 export interface Piece {
   file: string;
@@ -93,6 +93,18 @@ export const shelves: Shelf[] = [
     ],
   },
   {
+    id: 'scenery',
+    title: { fr: 'Les décors', en: 'Scenery' },
+    height: 198,
+    pieces: [
+      { file: 'scenery-floe', name: { fr: 'Banquise', en: 'Ice floe' }, item: { fr: 'Décor de départ', en: 'Starting scenery' }, way: 'free' },
+      { file: 'scenery-sunset', name: { fr: 'Banquise au couchant', en: 'Sunset ice floe' }, item: { fr: 'Décor du soir', en: 'Evening scenery' }, way: 'earn', goal: { fr: 'Atteindre 500 m', en: 'Reach 500 m' } },
+      { file: 'scenery-cave', name: { fr: 'Grotte de glace', en: 'Ice cave' }, item: { fr: 'Décor sous la glace', en: 'Under-the-ice scenery' }, way: 'earn', goal: { fr: 'Atteindre 1 500 m', en: 'Reach 1,500 m' } },
+      { file: 'scenery-village', name: { fr: 'Village de glace', en: 'Ice village' }, item: { fr: 'Décor avec igloos', en: 'Igloo scenery' }, way: 'ice' },
+      { file: 'scenery-forest', name: { fr: 'Forêt enneigée', en: 'Snowy forest' }, item: { fr: 'Décor avec sapins', en: 'Fir tree scenery' }, way: 'ice' },
+    ],
+  },
+  {
     id: 'trails',
     title: { fr: 'Les traînées', en: 'Trails' },
     height: 149,
@@ -121,6 +133,7 @@ export const wardrobe: Record<Lang, Copy> = {
       'Quand la boutique ouvrira dans le jeu, les achats passeront par l’App Store et seront réservés aux adultes, ou aux mineurs avec l’accord d’un parent.',
     ],
     ways: {
+      free: { tag: 'Offert', text: 'dès le début' },
       earn: { tag: 'À gagner', text: 'en réussissant un objectif dans le jeu' },
       ice: { tag: 'Glaçons', text: 'la monnaie du jeu' },
       shop: { tag: 'Boutique du jeu', text: 'à l’ouverture de la boutique' },
@@ -135,6 +148,7 @@ export const wardrobe: Record<Lang, Copy> = {
       'When the shop opens in the game, purchases will go through the App Store and will be for adults only, or for minors with a parent’s consent.',
     ],
     ways: {
+      free: { tag: 'Free', text: 'from the start' },
       earn: { tag: 'To earn', text: 'by reaching a goal in the game' },
       ice: { tag: 'Ice cubes', text: 'the in-game currency' },
       shop: { tag: 'In-game shop', text: 'once the shop opens' },
