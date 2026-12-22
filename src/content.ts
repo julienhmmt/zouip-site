@@ -27,6 +27,8 @@ export const help: Record<Lang, Document> = {
           'En vol, gardez le doigt posé pour planer.',
           'Pendant la glisse, touchez pour un petit saut qui évite les trous d’eau.',
           'Poisson rond corail : rebond. Poisson fin bleu : vitesse.',
+          'Pastille claire : un bonus. Pastille foncée : à éviter.',
+          'Sur la glace, le pingouin glisse mieux ; la poudreuse le freine.',
         ],
       },
       { title: 'Faut-il Internet ?', paragraphs: ['Non.'] },
@@ -48,6 +50,8 @@ export const help: Record<Lang, Document> = {
           'In the air, keep your finger down to glide.',
           'While sliding, tap for a small hop over water holes.',
           'Round coral fish: bounce. Slim blue fish: speed.',
+          'Light badge: a bonus. Dark badge: avoid it.',
+          'The penguin slides better on ice; powder snow slows it down.',
         ],
       },
       { title: 'Do I need the Internet?', paragraphs: ['No.'] },
@@ -66,9 +70,10 @@ export const privacy: Record<Lang, Document> = {
       {
         title: 'L’application',
         paragraphs: [
-          'Zouip ne collecte aucune donnée personnelle. L’application n’a pas de compte, pas de publicité, pas d’outil de mesure ni de suivi, et n’envoie rien sur Internet. Elle ne demande aucune autorisation et n’envoie aucune notification.',
+          'Zouip ne collecte aucune donnée personnelle. L’application n’a pas de compte, pas de publicité, pas d’outil de mesure ni de suivi, et n’envoie rien d’elle-même sur Internet. Elle ne demande aucune autorisation et n’envoie aucune notification.',
           'Le record, les hauts faits, le réglage du son et le fait d’avoir vu l’aide sont enregistrés sur votre iPhone uniquement. Ils peuvent faire partie de la sauvegarde de l’iPhone (iCloud ou ordinateur), gérée par Apple selon vos réglages. L’éditeur n’y a pas accès.',
-          'Aucune donnée n’est partagée avec des tiers.',
+          'Le bouton « Partager » crée sur votre iPhone une image du lancer et un court texte, sans aucune donnée personnelle. Ils ne partent que si vous choisissez un destinataire ou une application, qui les traite alors selon ses propres règles.',
+          'L’éditeur ne reçoit rien et ne transmet aucune donnée à des tiers.',
         ],
       },
       {
@@ -97,9 +102,10 @@ export const privacy: Record<Lang, Document> = {
       {
         title: 'The app',
         paragraphs: [
-          'Zouip does not collect any personal data. The app has no account, no advertising, no analytics or tracking tool, and sends nothing over the Internet. It asks for no permission and sends no notification.',
+          'Zouip does not collect any personal data. The app has no account, no advertising, no analytics or tracking tool, and sends nothing over the Internet by itself. It asks for no permission and sends no notification.',
           "Your record, your achievements, the sound setting and the fact that you have seen the help are stored on your iPhone only. They may be part of your iPhone's backup (iCloud or computer), handled by Apple according to your settings. The publisher has no access to it.",
-          'No data is shared with third parties.',
+          'The “Share” button creates a picture of your throw and a short text on your iPhone, with no personal data. They are only sent if you choose a recipient or an app, which then handles them under its own rules.',
+          'The publisher receives nothing and passes no data to third parties.',
         ],
       },
       {
@@ -137,6 +143,8 @@ export const preview: Record<Lang, Preview> = {
       { file: 'fr/home', caption: 'Prêt à jouer', alt: 'Écran d’accueil : l’ours, le pingouin, le record et le bouton Jouer.' },
       { file: 'fr/start', caption: 'Dosez l’élan', alt: 'L’ours attend, la jauge de puissance se remplit.' },
       { file: 'fr/slide', caption: 'Glissez et ramassez', alt: 'Le pingouin glisse sur le ventre, près de poissons et d’un trou d’eau.' },
+      { file: 'fr/bonus', caption: 'Bonus et malus', alt: 'En vol, parmi les pastilles claires à attraper et les pastilles foncées à éviter.' },
+      { file: 'fr/night', caption: 'Jouez de nuit', alt: 'La banquise de nuit, sous la lune et les aurores boréales.' },
       { file: 'fr/end', caption: 'Battez votre record', alt: 'Fin de lancer à 214 mètres, nouveau record.' },
     ],
   },
@@ -147,6 +155,8 @@ export const preview: Record<Lang, Preview> = {
       { file: 'en/home', caption: 'Ready to play', alt: 'Home screen: the bear, the penguin, your best and the Play button.' },
       { file: 'en/start', caption: 'Build up power', alt: 'The bear waits while the power gauge fills.' },
       { file: 'en/slide', caption: 'Slide and grab', alt: 'The penguin belly-slides near fish and a water hole.' },
+      { file: 'en/bonus', caption: 'Bonuses and traps', alt: 'In the air, among light badges to catch and dark badges to avoid.' },
+      { file: 'en/night', caption: 'Play at night', alt: 'The ice floe at night, under the moon and the northern lights.' },
       { file: 'en/end', caption: 'Beat your best', alt: 'End of a 214-metre throw, a new best.' },
     ],
   },

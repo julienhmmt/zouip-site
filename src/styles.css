@@ -141,11 +141,10 @@ body::after {
 @media (min-width: 40rem) {
   .card { padding: 2rem 2.25rem; }
   .points .card { padding: 1.5rem; }
-  .shots { gap: 1.75rem; }
+  .shots { grid-template-columns: repeat(3, 1fr); gap: 1.75rem; }
 }
 
 @media (min-width: 56rem) {
-  .shots { grid-template-columns: repeat(4, 1fr); }
   .intro { grid-template-columns: 1.35fr 1fr; align-items: center; gap: 2.5rem; text-align: left; }
 }
 
